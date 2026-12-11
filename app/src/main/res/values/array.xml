@@ -41,6 +41,7 @@
         <item>Русский</item>
         <item>한국어</item>
         <item>梗体中文 By@Pencil</item>
+        <item>Tiếng Việt</item>
     </string-array>
     <integer-array name="my_card_stroke_gradient_colors_light">
         <item>0x29ffffff</item>

@@ -36,6 +36,7 @@ class MainActivity : ComponentActivity() {
             4 -> Locale.forLanguageTag("ru")
             5 -> Locale.Builder().setLanguage("qaa").setExtension('x', "meme").build()
             6 -> Locale.KOREAN
+            8 -> Locale.forLanguageTag("vi")
             else -> null // 使用 null 代表系统默认
         }
 

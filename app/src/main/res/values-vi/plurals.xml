@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="time_ago_days">
+        <item quantity="other">%d ngày trước</item>
+    </plurals>
+    <plurals name="time_ago_hours">
+        <item quantity="other">%d giờ trước</item>
+    </plurals>
+    <plurals name="time_ago_minutes">
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+</resources>

@@ -139,6 +139,7 @@ fun about_setting(
                             4 -> Locale.Builder().setLanguage("ru").build()
                             5 -> Locale.Builder().setLanguage("qaa").setExtension('x', "meme").build()
                             6 -> Locale.KOREAN
+                            8 -> Locale.forLanguageTag("vi")
                             else -> Locale.getDefault() // 跟随系统
                         }
 
