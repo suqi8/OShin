@@ -24,6 +24,8 @@ body:
     attributes:
       label: 提交前确认
       options:
+        - label: 我的手机系统是 ColorOS 17，在支持范围内（ColorOS 16 及更早版本已不再支持，相关问题不会处理）。
+          required: true
         - label: 我用的是 [最新预览版](https://t.me/OPatchC)，问题仍然存在。
           required: true
         - label: 我已按上面的 1–4 自查过：作用域齐全、应用已注入、已重启、没有其他模块的同类功能同时开着。

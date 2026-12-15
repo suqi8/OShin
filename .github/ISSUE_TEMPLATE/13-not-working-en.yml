@@ -26,6 +26,8 @@ body:
     attributes:
       label: Pre-submission checklist
       options:
+        - label: My phone runs ColorOS 17, which is supported (ColorOS 16 and earlier are no longer supported; issues from them will be closed).
+          required: true
         - label: I'm on the [latest Preview build](https://t.me/OPatchC) and the problem still happens.
           required: true
         - label: I went through checks 1–4 above. Scopes are complete, the app is injected, I restarted it, and no other module has the same feature turned on.

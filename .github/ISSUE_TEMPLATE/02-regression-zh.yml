@@ -21,6 +21,8 @@ body:
     attributes:
       label: 提交前确认
       options:
+        - label: 我的手机系统是 ColorOS 17，在支持范围内（ColorOS 16 及更早版本已不再支持，相关问题不会处理）。
+          required: true
         - label: 我用的是 [最新预览版](https://t.me/OPatchC)，问题仍然存在。
           required: true
         - label: 我已用错误指纹或功能名 [搜索过 Issue](https://github.com/suqi8/OShin/issues?q=is%3Aissue)，没有相同的问题（有的话请到原 Issue 补充）。

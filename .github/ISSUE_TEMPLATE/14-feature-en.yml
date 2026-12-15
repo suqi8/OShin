@@ -15,6 +15,8 @@ body:
     attributes:
       label: Pre-submission checklist
       options:
+        - label: My phone runs ColorOS 17, which is supported (ColorOS 16 and earlier are no longer supported; issues from them will be closed).
+          required: true
         - label: I searched inside OShin and the feature doesn't exist yet.
           required: true
         - label: I have [searched the issues](https://github.com/suqi8/OShin/issues?q=is%3Aissue) and found no duplicate request (if there is one, please add to it instead).
